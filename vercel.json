@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "app/api/**/*": {
+      "maxDuration": 30
+    },
+    "**/page": {
+      "maxDuration": 30
+    }
+  },
+  "maxLambdaSize": "50mb",
+  "limits": {
+    "bodySize": "4.5mb"
+  }
+}

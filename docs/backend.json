@@ -1,0 +1,85 @@
+{
+  "entities": {
+    "participant": {
+      "title": "Participant",
+      "description": "A participant in the study jam.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the participant."
+        },
+        "name": {
+          "type": "string",
+          "description": "The name of the participant."
+        },
+        "email": {
+          "type": "string",
+          "description": "The email of the participant."
+        },
+        "badgesCompleted": {
+          "type": "number",
+          "description": "Number of skill badges completed."
+        },
+        "completedBadgeNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "An array of names of the skill badges completed by the participant."
+        },
+        "arcadeScore": {
+          "type": "number",
+          "description": "Score from the arcade games."
+        },
+        "completedGameNames": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "An array of names of the arcade games completed by the participant."
+        },
+        "creditsRedeemed": {
+          "type": "boolean",
+          "description": "Whether the participant has redeemed their credits."
+        },
+        "allBadgesAndGamesCompleted": {
+          "type": "boolean",
+          "description": "Whether the participant has completed all badges and games."
+        },
+        "rank": {
+          "type": "number",
+          "description": "The participant's rank on the leaderboard."
+        },
+        "totalScore": {
+          "type": "number",
+          "description": "The participant's total score."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "email",
+        "badgesCompleted",
+        "arcadeScore",
+        "creditsRedeemed",
+        "allBadgesAndGamesCompleted",
+        "rank",
+        "totalScore"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password"
+    ]
+  },
+  "firestore": {
+    "/participants/{participantId}": {
+      "schema": {
+        "$ref": "#/entities/participant"
+      },
+      "description": "Stores individual participant data."
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "User Avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxNTQ1Mzk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "2",
+      "description": "User Avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1525186402429-b4ff38bedec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBoYXBweXxlbnwwfHx8fDE3NjE1MDc3Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "3",
+      "description": "User Avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx1c2VyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjE1NDQ5NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user profile"
+    },
+    {
+      "id": "4",
+      "description": "User Avatar 4",
+      "imageUrl": "https://images.unsplash.com/photo-1692736475357-7c18bfbb808b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2MTU1NTI0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "5",
+      "description": "User Avatar 5",
+      "imageUrl": "https://images.unsplash.com/photo-1556157382-97eda2d62296?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzYxNDk1ODIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man professional"
+    },
+    {
+      "id": "6",
+      "description": "User Avatar 6",
+      "imageUrl": "https://images.unsplash.com/photo-1541427582316-9324eea67ad4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBvdXRkb29yfGVufDB8fHx8MTc2MTUyNzU5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person outdoor"
+    },
+    {
+      "id": "7",
+      "description": "User Avatar 7",
+      "imageUrl": "https://images.unsplash.com/photo-1554250660-d8ba2d397fed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMGdsYXNzZXN8ZW58MHx8fHwxNzYxNDkyMDU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman glasses"
+    },
+    {
+      "id": "8",
+      "description": "User Avatar 8",
+      "imageUrl": "https://images.unsplash.com/photo-1519058082700-08a0b56da9b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBiZWFyZHxlbnwwfHx8fDE3NjE1NDk1MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man beard"
+    },
+    {
+      "id": "9",
+      "description": "User Avatar 9",
+      "imageUrl": "https://images.unsplash.com/photo-1624377632657-3902bfd35958?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBjb2Rpbmd8ZW58MHx8fHwxNzYxNDg0NDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person coding"
+    },
+    {
+      "id": "10",
+      "description": "User Avatar 10",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1573162915877-b08d86c58ed5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHRlY2h8ZW58MHx8fHwxNzYxNTM3Njg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman tech"
+    },
+    {
+      "id": "11",
+      "description": "User Avatar 11",
+      "imageUrl": "https://images.unsplash.com/photo-1562124638-724e13052daf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2MTQ2NjAxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "12",
+      "description": "User Avatar 12",
+      "imageUrl": "https://images.unsplash.com/photo-1680177761664-0f37ced6e79c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBjcmVhdGl2ZXxlbnwwfHx8fDE3NjE1NTY4NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person creative"
+    },
+    {
+      "id": "reward-tier-1",
+      "description": "Tier 1 Rewards",
+      "imageUrl": "/tier1.png",
+      "imageHint": "prize pack"
+    },
+    {
+      "id": "reward-tier-2",
+      "description": "Tier 2 Rewards",
+      "imageUrl": "/tier2.png",
+      "imageHint": "tech gadgets"
+    },
+    {
+      "id": "reward-tier-3",
+      "description": "Tier 3 Rewards",
+      "imageUrl": "/tier3.png",
+      "imageHint": "stickers goodies"
+    }
+  ]
+}

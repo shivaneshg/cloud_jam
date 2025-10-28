@@ -1,0 +1,71 @@
+/**
+ * @file Firestore Security Rules
+ * @version 2
+ *
+ * @description This ruleset enforces a strict user-ownership model for participant data.
+ * All data is stored under the /participants/{participantId} collection.
+ *
+ * Core Philosophy:
+ *  - Data at /participants/{participantId} is considered private and accessible only to the authenticated user whose UID matches the {participantId}.
+ *  - List operation on `/participants` is denied
+ *
+ * Key Security Decisions:
+ *  - Users can only access their own participant data.
+ *  - Data validation is relaxed in this prototyping phase to allow for rapid iteration,
+ *    focusing primarily on authorization and relationship integrity.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Controls access to individual participant documents.
+     * @path /participants/{participantId}
+     * @allow (get) User with matching UID can read their own participant data. (e.g., request.auth.uid == 'user123' can read /participants/user123)
+     * @allow (create) User can create their own participant document if the ID matches their UID.
+     * @allow (update) User can update their own participant document.
+     * @allow (delete) User can delete their own participant document.
+     * @deny (get) User cannot read another user's participant data. (e.g., request.auth.uid == 'user123' cannot read /participants/user456)
+     * @deny (list) Listing is not allowed.
+     * @deny (create) User cannot create a document with an ID that doesn't match their UID.
+     * @deny (update) User cannot update another user's participant data.
+     * @deny (delete) User cannot delete another user's participant data.
+     * @principle Enforces document ownership for all operations.
+     */
+    match /participants/{participantId} {
+      allow get: if isSignedIn() && isOwner(participantId);
+      allow list: if false;
+      allow create: if isSignedIn() && isOwner(participantId) && request.resource.data.id == request.auth.uid;
+      allow update: if isSignedIn() && isExistingOwner(participantId) && request.resource.data.id == resource.data.id;
+      allow delete: if isSignedIn() && isExistingOwner(participantId);
+    }
+
+    // Helper functions
+
+    /**
+     * @description Checks if the user is signed in.
+     * @return {bool} True if the user is signed in, false otherwise.
+     */
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    /**
+     * @description Checks if the authenticated user is the owner of the document.
+     * @param {string} userId The user ID to compare against the authenticated user's UID.
+     * @return {bool} True if the user is the owner, false otherwise.
+     */
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    /**
+     * @description Checks if the authenticated user is the owner of the document and the document exists.
+     * @param {string} userId The user ID to compare against the authenticated user's UID.
+     * @return {bool} True if the user is the existing owner, false otherwise.
+     */
+    function isExistingOwner(userId) {
+      return isOwner(userId) && resource != null;
+    }
+  }
+}
